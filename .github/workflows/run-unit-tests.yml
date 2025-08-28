@@ -14,4 +14,4 @@ jobs:
         uses: actions/checkout@v5.0.0
 
       - name: run unit test
-        run: mvn test
+        run: npm test
